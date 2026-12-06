@@ -1,0 +1,27 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 24, // Valore ideale per una barra sottile ma che non taglia i font
+    "spacing": 2,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": [
+        "bluetooth",
+        "network"
+    ],
+
+    "clock": {
+        "format": "{:%H:%M}"
+    },
+    
+    "bluetooth": {
+        "format": "BT: off",
+        "format-connected": "BT: {num_connections}"
+    },
+
+    "network": {
+        "format-wifi": "WLAN: {essid}",
+        "format-ethernet": "LAN: connected",
+        "format-disconnected": "Network: Disconnected"
+    }
+}

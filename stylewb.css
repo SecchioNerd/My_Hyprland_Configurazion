@@ -1,0 +1,62 @@
+window#waybar {
+    padding: 0px 0px;
+    margin: 0px;
+    min-height: 0px;
+    background-color: transparent;
+    color: #c0caf5;
+    /* Sistemata la riga che Nano tagliava */
+    /* font-family: "JetBrainsMono Nerd Font", Roboto, Helvetica, Arial, sans-serif;*/
+    font-size: 10px;
+}
+
+#clock {
+    font-size: 14px; /* Leggermente più piccolo per non forzare la barra ad allargarsi */
+}
+
+#network, #bluetooth {
+    /* Ridotto il margine verticale a 0 per non gonfiare la barra */
+    margin: 2px 5px; 
+}
+
+/*
+#workspaces {
+   color:rgb(0,0,0);
+}
+*/
+
+.modules-right {
+    padding-top:0px;
+    padding-bottom:0px;
+    margin-top: 10px;   /* Ridotto da 10px a 5px */
+    margin-right: 10px; /* Aumentato per staccarla di più dal bordo destro */
+    border-radius: 50px;
+    border: solid 2px rgba(255,255,255,1);
+    background-color: black;
+}
+
+.modules-left {
+	background-color: rgba(155,150,150,0.8);
+}
+
+
+.modles-center {
+    margin-top: 10px;
+    background-color: #ffffff; /* Aggiunto ; */
+    border-bottom-left-radius: 20px; /* Corretto */
+    border-bottom-right-radius: 20px; /* Corretto */    
+}
+/*
+.modles-center:hover{
+    animation: ingrandimentoCentro 1s ease 1 forwards;
+}
+
+@keyframes ingrandimentoCentro {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(2);
+  }
+}
+
+*/
